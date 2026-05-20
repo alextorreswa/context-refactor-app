@@ -1,0 +1,17 @@
+import { useContext } from "react";
+import { UserContext } from "../UserContext";
+
+function UserProfile() {
+  const { user } = useContext(UserContext);
+
+  return (
+    <div className="profile-card">
+      <h3>User Profile</h3>
+      <p><strong>Name:</strong> {user.name}</p>
+      <p><strong>Email:</strong> {user.email}</p>
+      <p><strong>Theme:</strong> {user.themePreference}</p>
+    </div>
+  );
+}
+
+export default UserProfile;

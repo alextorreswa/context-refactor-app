@@ -1,0 +1,19 @@
+.app {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.dashboard,
+.sidebar,
+.profile-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.profile-card {
+  background-color: #f3f6ff;
+}
